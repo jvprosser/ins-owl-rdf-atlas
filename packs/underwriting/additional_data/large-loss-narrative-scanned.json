@@ -1,0 +1,139 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 2,
+    "doc_size_bytes": 624190
+  },
+  "document_annotation": {
+    "document_metadata": {
+      "document_type": "Large Loss Narrative & Remediation Proof",
+      "named_insured": "Oakridge Plaza Holdings, LLC",
+      "date_prepared": "2026-11-15",
+      "related_claim_date": "2024-02-18",
+      "related_claim_amount": 14250.0
+    },
+    "loss_narrative": {
+      "author": "Elena Rostova",
+      "title": "Managing Member",
+      "claim_description": "On February 18, 2024, a severe winter wind and hail storm passed through Milford, CT. High winds detached the protective metal shroud/casing on the rooftop HVAC condenser unit serving Unit B (Harborview Dental). The detached shroud damaged the immediate surrounding TPO membrane and shorted the condenser motor.",
+      "remediation_actions": [
+        "Immediate emergency tarping by Coastal Roofing to prevent water intrusion.",
+        "Full replacement of the 5-ton HVAC condenser unit and shroud by Apex Mechanical.",
+        "Patching and heat-welding of the affected 10x10 sq. ft. TPO membrane section by Coastal Roofing.",
+        "Passed municipal mechanical inspection."
+      ],
+      "future_mitigation": "All remaining RTU shrouds were proactively inspected and retrofitted with reinforced hurricane strapping to prevent future detachment.",
+      "signature_detected": true
+    },
+    "remediation_proof_invoice": {
+      "contractor_name": "Apex Mechanical & Roofing Contractors",
+      "invoice_number": "INV-2402-991A",
+      "invoice_date": "2024-03-05",
+      "total_amount": 14250.0,
+      "status": "Paid in Full",
+      "line_items": [
+        {
+          "description": "Emergency service call and roof tarping",
+          "amount": 850.0
+        },
+        {
+          "description": "Trane 5-Ton Rooftop Packaged Unit (Condenser only) & Shroud",
+          "amount": 9200.0
+        },
+        {
+          "description": "Crane fee for RTU hoist",
+          "amount": 1500.0
+        },
+        {
+          "description": "TPO Membrane repair (10x10 heat weld)",
+          "amount": 1200.0
+        },
+        {
+          "description": "Labor and municipal permit fees",
+          "amount": 1500.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# OAKRIDGE PLAZA HOLDINGS, LLC\n1200 Harbor View Drive, Suite 400 | Stamford, CT 06902\n\n**DATE:** November 15, 2026\n**TO:** Commercial Property Underwriting\n**RE:** Loss Narrative – Claim # 3589-21-04 (Chubb National Ins. Co.)\n**DATE OF LOSS:** 02/18/2024\n\n### CLAIM DESCRIPTION\nOn February 18, 2024, a severe winter wind and hail storm passed through Milford, CT. High winds detached the protective metal shroud/casing on the rooftop HVAC condenser unit serving Unit B (Harborview Dental). The detached shroud damaged the immediate surrounding TPO membrane and shorted the condenser motor. No interior water damage occurred, and tenant operations were not interrupted.\n\n### REMEDIATION & REPAIR\n1. Immediate emergency tarping by Coastal Roofing to prevent water intrusion.\n2. Full replacement of the 5-ton HVAC condenser unit and shroud by Apex Mechanical.\n3. Patching and heat-welding of the affected 10x10 sq. ft. TPO membrane section.\n4. Passed municipal mechanical inspection on 03/10/2024.\n\n### MITIGATION TO PREVENT RECURRENCE\nWhile the contractors were on-site, we commissioned them to proactively inspect all remaining RTU shrouds. They retrofitted the remaining units with reinforced hurricane strapping to prevent future wind detachment.\n\nSincerely,\n/s/ Elena Rostova\nManaging Member",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.978,
+        "minimum_page_confidence_score": 0.741,
+        "word_confidence_scores": [
+          { "text": "OAKRIDGE", "confidence": 0.998 },
+          { "text": "PLAZA", "confidence": 0.997 },
+          { "text": "02/18/2024", "confidence": 0.985 },
+          { "text": "shroud", "confidence": 0.942 },
+          { "text": "tarping", "confidence": 0.951 },
+          { "text": "retrofitted", "confidence": 0.932 },
+          { "text": "Elena", "confidence": 0.768 },
+          { "text": "Rostova", "confidence": 0.741 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "On February 18, 2024, a severe winter wind and hail storm passed through Milford, CT. High winds detached the protective metal shroud/casing...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.965,
+            "minimum_content_confidence_score": 0.942,
+            "block_type_confidence_score": 0.995
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "markdown": "# APEX MECHANICAL & ROOFING CONTRACTORS\n405 Industrial Parkway, Orange, CT 06477 | (203) 555-8821\n\n**INVOICE #:** INV-2402-991A | **DATE:** 03/05/2024\n**BILL TO:** Oakridge Plaza Holdings, LLC\n**JOB SITE:** 840 Boston Post Road (Unit B Rooftop)\n\n### SERVICES RENDERED\n| DESCRIPTION | AMOUNT |\n| :--- | :--- |\n| Emergency service call and roof tarping (02/18/24) | $850.00 |\n| Trane 5-Ton Rooftop Packaged Unit (Condenser only) & Shroud | $9,200.00 |\n| Crane fee for RTU hoist | $1,500.00 |\n| TPO Membrane repair (10x10 heat weld) | $1,200.00 |\n| Labor and municipal permit fees | $1,500.00 |\n| **TOTAL DUE** | **$14,250.00** |\n\n**STATUS: [X] PAID IN FULL** (Check #4491, 03/12/2024)",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.962,
+        "minimum_page_confidence_score": 0.814,
+        "word_confidence_scores": [
+          { "text": "APEX", "confidence": 0.995 },
+          { "text": "MECHANICAL", "confidence": 0.992 },
+          { "text": "INV-2402-991A", "confidence": 0.976 },
+          { "text": "03/05/2024", "confidence": 0.985 },
+          { "text": "$9,200.00", "confidence": 0.988 },
+          { "text": "Crane", "confidence": 0.971 },
+          { "text": "hoist", "confidence": 0.924 },
+          { "text": "weld)", "confidence": 0.814 },
+          { "text": "$14,250.00", "confidence": 0.991 },
+          { "text": "PAID", "confidence": 0.994 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "content": "| DESCRIPTION | AMOUNT | ...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.958,
+            "minimum_content_confidence_score": 0.814,
+            "block_type_confidence_score": 0.997
+          }
+        },
+        {
+          "type": "text",
+          "content": "STATUS: [X] PAID IN FULL (Check #4491, 03/12/2024)",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.971,
+            "minimum_content_confidence_score": 0.912,
+            "block_type_confidence_score": 0.990
+          }
+        }
+      ]
+    }
+  ]
+}

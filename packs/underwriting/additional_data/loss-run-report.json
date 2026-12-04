@@ -1,0 +1,89 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 3,
+    "doc_size_bytes": 1024840
+  },
+  "document_annotation": {
+    "report_metadata": {
+      "document_type": "Carrier Loss Run",
+      "carrier": "Hartford Fire Insurance Company",
+      "named_insured": "Oakridge Plaza Holdings, LLC",
+      "valuation_date": "2026-10-15",
+      "report_run_date": "2026-10-16"
+    },
+    "policy_summary": [
+      {
+        "policy_number": "42-UEN-88412",
+        "policy_term": "12/01/2025 to 12/01/2026",
+        "line_of_business": "Commercial Package (Property & GL)",
+        "total_claims": 0,
+        "total_incurred": 0.0,
+        "total_paid": 0.0,
+        "total_reserved": 0.0,
+        "total_recovered": 0.0
+      },
+      {
+        "policy_number": "42-UEN-88412",
+        "policy_term": "12/01/2024 to 12/01/2025",
+        "line_of_business": "Commercial Package (Property & GL)",
+        "total_claims": 0,
+        "total_incurred": 0.0,
+        "total_paid": 0.0,
+        "total_reserved": 0.0,
+        "total_recovered": 0.0
+      }
+    ],
+    "claims_detail": [],
+    "aggregate_totals": {
+      "total_claims_count": 0,
+      "total_paid_indemnity": 0.0,
+      "total_paid_expense": 0.0,
+      "total_outstanding_reserve": 0.0,
+      "total_gross_incurred": 0.0
+    },
+    "certification": {
+      "statement": "This report is a true and accurate summary of claims reported to Hartford Fire Insurance Company as of the valuation date.",
+      "authorized_signature_detected": false
+    }
+  },
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# THE HARTFORD\n## OFFICIAL CARRIER LOSS EXPERIENCE REPORT\n\n**NAMED INSURED:** Oakridge Plaza Holdings, LLC\n**VALUATION DATE:** 10/15/2026 | **RUN DATE:** 10/16/2026\n**PRODUCER:** Beacon Commercial Risk Partners, LLC\n\n### POLICY TERM SUMMARY\n\n| POLICY NUMBER | EFFECTIVE DATES | LOB | CLAIMS | PAID | RESERVED | RECOVERED | TOTAL INCURRED |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 42-UEN-88412 | 12/01/2025 - 12/01/2026 | CPP | 0 | $0.00 | $0.00 | $0.00 | $0.00 |\n| 42-UEN-88412 | 12/01/2024 - 12/01/2025 | CPP | 0 | $0.00 | $0.00 | $0.00 | $0.00 |\n\n### CLAIMS DETAIL (12/01/2024 to 12/01/2026)\n*No claims reported during this period.*\n\n### ACCOUNT AGGREGATE TOTALS (2 Years)\n- **Total Claims:** 0\n- **Total Paid:** $0.00\n- **Total Reserved:** $0.00\n- **Total Incurred:** $0.00\n\n*This report is a true and accurate summary of claims reported to Hartford Fire Insurance Company as of the valuation date.*",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.985,
+        "minimum_page_confidence_score": 0.942,
+        "word_confidence_scores": [
+          { "text": "HARTFORD", "confidence": 0.998 },
+          { "text": "LOSS", "confidence": 0.995 },
+          { "text": "EXPERIENCE", "confidence": 0.992 },
+          { "text": "10/15/2026", "confidence": 0.988 },
+          { "text": "10/16/2026", "confidence": 0.987 },
+          { "text": "42-UEN-88412", "confidence": 0.976 },
+          { "text": "12/01/2025", "confidence": 0.981 },
+          { "text": "$0.00", "confidence": 0.990 },
+          { "text": "No", "confidence": 0.965 },
+          { "text": "claims", "confidence": 0.958 },
+          { "text": "reported", "confidence": 0.942 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "content": "| POLICY NUMBER | EFFECTIVE DATES | LOB | CLAIMS | PAID | RESERVED | RECOVERED | TOTAL INCURRED | ...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.982,
+            "minimum_content_confidence_score": 0.976,
+            "block_type_confidence_score": 0.999
+          }
+        }
+      ]
+    }
+  ]
+}

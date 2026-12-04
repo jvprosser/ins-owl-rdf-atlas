@@ -1,0 +1,113 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 1,
+    "doc_size_bytes": 215440
+  },
+  "document_annotation": {
+    "document_metadata": {
+      "document_type": "Tenant Roster & Business Classifications",
+      "named_insured": "Oakridge Plaza Holdings, LLC",
+      "property_address": "840 Boston Post Road, Milford, CT 06460",
+      "as_of_date": "2026-11-15"
+    },
+    "building_summary": {
+      "total_rentable_area_sq_ft": 18500,
+      "occupied_area_sq_ft": 18500,
+      "vacant_area_sq_ft": 0,
+      "vacancy_rate_percentage": 0.0,
+      "total_units": 4
+    },
+    "tenant_roster": [
+      {
+        "unit_number": "A",
+        "tenant_name": "Gourmet Corner Market",
+        "area_sq_ft": 6500,
+        "percent_of_total_area": 35.1,
+        "business_classification": "Retail - Specialty Grocery",
+        "operations_description": "Neighborhood market selling fresh produce, pre-packaged foods, and cold deli items. No commercial cooking, deep-fat frying, or grease-laden vapors (electric convection ovens for baking only).",
+        "lease_expiration": "2028-10-31"
+      },
+      {
+        "unit_number": "B",
+        "tenant_name": "Harborview Dental & Orthodontics",
+        "area_sq_ft": 4500,
+        "percent_of_total_area": 24.3,
+        "business_classification": "Medical Office - Dental Clinic",
+        "operations_description": "Outpatient dental clinic. Operates independent dental X-ray equipment. No general anesthesia or overnight patient stays.",
+        "lease_expiration": "2031-03-31"
+      },
+      {
+        "unit_number": "C",
+        "tenant_name": "Coastal Physical Therapy & Wellness",
+        "area_sq_ft": 4000,
+        "percent_of_total_area": 21.6,
+        "business_classification": "Medical Office - Physical Therapy",
+        "operations_description": "Outpatient physical therapy and rehabilitation clinic. Includes standard exercise equipment and treatment tables. No aquatic therapy/pools.",
+        "lease_expiration": "2029-06-30"
+      },
+      {
+        "unit_number": "D",
+        "tenant_name": "Edward Jones Financial Advisory",
+        "area_sq_ft": 3500,
+        "percent_of_total_area": 18.9,
+        "business_classification": "Professional Office - Financial Services",
+        "operations_description": "Standard professional office space for financial planning and wealth management. Low foot traffic, standard office exposures.",
+        "lease_expiration": "2027-12-31"
+      }
+    ],
+    "certification": {
+      "certified_by": "Harbor View Property Management, Inc.",
+      "signature_detected": true
+    }
+  },
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# TENANT ROSTER & BUSINESS CLASSIFICATIONS\n**AS OF:** 11/15/2026 | **PROPERTY:** 840 Boston Post Road, Milford, CT 06460\n**OWNER:** Oakridge Plaza Holdings, LLC\n\n### BUILDING PORTFOLIO SUMMARY\n- **Total Rentable Sq. Ft.:** 18,500\n- **Occupied Sq. Ft.:** 18,500\n- **Vacant Sq. Ft.:** 0\n- **Current Vacancy Rate:** 0.0%\n\n### DETAILED UNIT MIX\n\n| UNIT | TENANT NAME | SQ FT | % OF BLDG | CLASSIFICATION | LEASE EXP |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| A | Gourmet Corner Market | 6,500 | 35.1% | Retail - Specialty Grocery | 10/31/2028 |\n| B | Harborview Dental & Orthodontics | 4,500 | 24.3% | Medical Office - Dental Clinic | 03/31/2031 |\n| C | Coastal Physical Therapy & Wellness | 4,000 | 21.6% | Medical Office - Physical Therapy | 06/30/2029 |\n| D | Edward Jones Financial Advisory | 3,500 | 18.9% | Professional Office - Financial Services | 12/31/2027 |\n\n### OPERATIONS DESCRIPTIONS\n- **Unit A (Gourmet Corner Market):** Neighborhood market selling fresh produce, pre-packaged foods, and cold deli items. No commercial cooking, deep-fat frying, or grease-laden vapors (electric convection ovens for baking only).\n- **Unit B (Harborview Dental):** Outpatient dental clinic. Operates independent dental X-ray equipment. No general anesthesia or overnight patient stays.\n- **Unit C (Coastal Physical Therapy):** Outpatient physical therapy and rehabilitation clinic. Includes standard exercise equipment and treatment tables. No aquatic therapy/pools.\n- **Unit D (Edward Jones):** Standard professional office space for financial planning and wealth management. Low foot traffic, standard office exposures.\n\n*Certified accurate by Harbor View Property Management, Inc.*\n/s/ David Chen, Property Manager",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.971,
+        "minimum_page_confidence_score": 0.812,
+        "word_confidence_scores": [
+          { "text": "18,500", "confidence": 0.988 },
+          { "text": "0.0%", "confidence": 0.995 },
+          { "text": "6,500", "confidence": 0.981 },
+          { "text": "35.1%", "confidence": 0.964 },
+          { "text": "24.3%", "confidence": 0.957 },
+          { "text": "21.6%", "confidence": 0.962 },
+          { "text": "18.9%", "confidence": 0.955 },
+          { "text": "grease-laden", "confidence": 0.941 },
+          { "text": "X-ray", "confidence": 0.938 },
+          { "text": "aquatic", "confidence": 0.947 },
+          { "text": "Chen,", "confidence": 0.842 },
+          { "text": "Manager", "confidence": 0.812 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "content": "| UNIT | TENANT NAME | SQ FT | % OF BLDG | CLASSIFICATION | LEASE EXP | ...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.965,
+            "minimum_content_confidence_score": 0.955,
+            "block_type_confidence_score": 0.992
+          }
+        },
+        {
+          "type": "text",
+          "content": "- Unit A (Gourmet Corner Market): Neighborhood market selling fresh produce, pre-packaged foods, and cold deli items. No commercial cooking, deep-fat frying, or grease-laden vapors (electric convection ovens for baking only).",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.978,
+            "minimum_content_confidence_score": 0.941,
+            "block_type_confidence_score": 0.996
+          }
+        }
+      ]
+    }
+  ]
+}

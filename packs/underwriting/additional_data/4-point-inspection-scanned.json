@@ -1,0 +1,97 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 1,
+    "doc_size_bytes": 182410
+  },
+  "document_annotation": {
+    "form_metadata": {
+      "form_title": "4-POINT SYSTEM UPDATE VERIFICATION",
+      "inspection_date": "2026-11-10",
+      "property_address": "840 Boston Post Road, Milford, CT 06460",
+      "named_insured": "Oakridge Plaza Holdings, LLC",
+      "year_built": 2004
+    },
+    "system_updates": {
+      "roof": {
+        "system_type": "TPO Membrane over rigid insulation",
+        "year_last_updated": 2021,
+        "update_type": "Full Replacement",
+        "notes": "15-year manufacturer warranty on file. No active leaks detected."
+      },
+      "plumbing": {
+        "system_type": "Copper supply / PVC drain lines",
+        "year_last_updated": 2004,
+        "update_type": "Original",
+        "notes": "No polybutylene piping present. Backflow preventers inspected annually (last passed 08/2026)."
+      },
+      "electrical": {
+        "system_type": "100% Copper, 800-amp main service, individual tenant sub-panels",
+        "year_last_updated": 2004,
+        "update_type": "Original",
+        "notes": "No aluminum branch wiring. Thermal infrared scan passed in 2025 with no hotspots."
+      },
+      "hvac": {
+        "system_type": "Four (4) rooftop packaged gas/electric units (5 to 7.5 ton)",
+        "year_last_updated": 2023,
+        "update_type": "Partial Replacement",
+        "notes": "2 RTUs replaced in 2021; remaining 2 RTUs replaced in 2023. Quarterly preventative maintenance contract in place."
+      }
+    },
+    "inspector_certification": {
+      "inspector_name": "James OConnor",
+      "license_number": "HOI.0004921",
+      "company_name": "OConnor Commercial Inspections, LLC",
+      "signature_detected": true,
+      "date_signed": "2026-11-10"
+    }
+  },
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# 4-POINT SYSTEM UPDATE VERIFICATION\n**DATE OF INSPECTION:** 11/10/2026 | **YEAR BUILT:** 2004\n**PROPERTY ADDRESS:** 840 Boston Post Road, Milford, CT 06460\n**NAMED INSURED:** Oakridge Plaza Holdings, LLC\n\n### 1. ROOF\n- **TYPE:** TPO Membrane over rigid insulation\n- **YEAR UPDATED:** 2021 | **UPDATE TYPE:** [X] Full Replacement [ ] Partial [ ] Original\n- **NOTES:** 15-year manufacturer warranty on file. No active leaks detected.\n\n### 2. PLUMBING\n- **TYPE:** Copper supply / PVC drain lines\n- **YEAR UPDATED:** 2004 | **UPDATE TYPE:** [ ] Full Replacement [ ] Partial [X] Original\n- **NOTES:** No polybutylene piping present. Backflow preventers inspected annually (last passed 08/2026).\n\n### 3. ELECTRICAL\n- **TYPE:** 100% Copper, 800-amp main service, individual tenant sub-panels\n- **YEAR UPDATED:** 2004 | **UPDATE TYPE:** [ ] Full Replacement [ ] Partial [X] Original\n- **NOTES:** No aluminum branch wiring. Thermal infrared scan passed in 2025 with no hotspots.\n\n### 4. HVAC (Heating, Ventilation, Air Conditioning)\n- **TYPE:** Four (4) rooftop packaged gas/electric units (5 to 7.5 ton)\n- **YEAR UPDATED:** 2023 | **UPDATE TYPE:** [ ] Full Replacement [X] Partial [ ] Original\n- **NOTES:** 2 RTUs replaced in 2021; remaining 2 RTUs replaced in 2023. Quarterly PM contract in place.\n\n### INSPECTOR CERTIFICATION\n- **INSPECTOR NAME:** James OConnor | **LICENSE #:** HOI.0004921\n- **COMPANY:** OConnor Commercial Inspections, LLC\n- **SIGNATURE:** /s/ James OConnor | **DATE:** 11/10/2026",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.961,
+        "minimum_page_confidence_score": 0.718,
+        "word_confidence_scores": [
+          { "text": "2021", "confidence": 0.985 },
+          { "text": "Full", "confidence": 0.991 },
+          { "text": "2004", "confidence": 0.988 },
+          { "text": "Original", "confidence": 0.952 },
+          { "text": "2004", "confidence": 0.982 },
+          { "text": "Original", "confidence": 0.941 },
+          { "text": "2023", "confidence": 0.976 },
+          { "text": "Partial", "confidence": 0.965 },
+          { "text": "HOI.0004921", "confidence": 0.892 },
+          { "text": "James", "confidence": 0.742 },
+          { "text": "OConnor", "confidence": 0.718 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "TYPE: 100% Copper, 800-amp main service, individual tenant sub-panels\nYEAR UPDATED: 2004 | UPDATE TYPE: [ ] Full Replacement [ ] Partial [X] Original",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.958,
+            "minimum_content_confidence_score": 0.941,
+            "block_type_confidence_score": 0.989
+          }
+        },
+        {
+          "type": "text",
+          "content": "INSPECTOR NAME: James OConnor | LICENSE #: HOI.0004921\nCOMPANY: OConnor Commercial Inspections, LLC\nSIGNATURE: /s/ James OConnor | DATE: 11/10/2026",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.865,
+            "minimum_content_confidence_score": 0.718,
+            "block_type_confidence_score": 0.974
+          }
+        }
+      ]
+    }
+  ]
+}

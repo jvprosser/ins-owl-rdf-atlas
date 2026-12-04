@@ -1,0 +1,130 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 1,
+    "doc_size_bytes": 412550
+  },
+  "document_annotation": {
+    "form_metadata": {
+      "form_number": "ACORD 810",
+      "form_edition": "2015/12",
+      "form_title": "BUSINESS INCOME / EXTRA EXPENSE / RENTAL VALUE WORKSHEET",
+      "worksheet_date": "2026-11-15",
+      "named_insured": "Oakridge Plaza Holdings, LLC",
+      "applicable_location": {
+        "premises_number": "001",
+        "building_number": "001",
+        "address": "840 Boston Post Road, Milford, CT 06460"
+      }
+    },
+    "rental_value_calculation": {
+      "coverage_type_selected": "Rental Value Only",
+      "financial_period": "12-Month Projection (12/01/2026 to 12/01/2027)",
+      "gross_income": {
+        "annual_gross_rent": 435000.0,
+        "tenant_contributions_taxes_cam": 105000.0,
+        "fair_rental_value_vacant_space": 0.0,
+        "total_gross_rental_income": 540000.0
+      },
+      "deductions_non_continuing_expenses": {
+        "janitorial_services": 12500.0,
+        "landscaping_and_snow_removal": 18500.0,
+        "utilities_water_sewer_electric": 25000.0,
+        "ordinary_payroll_maintenance": 0.0,
+        "property_management_fees": 4000.0,
+        "total_deductions": 60000.0
+      },
+      "net_estimated_exposure": {
+        "net_rental_value": 480000.0,
+        "selected_limit_of_insurance": 480000.0,
+        "monthly_limitation_fraction": "1/3",
+        "coinsurance_percentage": null
+      }
+    },
+    "tenant_rent_roll_summary": [
+      {
+        "unit": "A",
+        "tenant_name": "Gourmet Corner Market",
+        "square_footage": 6500,
+        "annual_base_rent": 156000.0
+      },
+      {
+        "unit": "B",
+        "tenant_name": "Harborview Dental & Orthodontics",
+        "square_footage": 4500,
+        "annual_base_rent": 117000.0
+      },
+      {
+        "unit": "C",
+        "tenant_name": "Coastal Physical Therapy & Wellness",
+        "square_footage": 4000,
+        "annual_base_rent": 92000.0
+      },
+      {
+        "unit": "D",
+        "tenant_name": "Edward Jones Financial Advisory",
+        "square_footage": 3500,
+        "annual_base_rent": 70000.0
+      }
+    ],
+    "signatures": {
+      "prepared_by": "Elena Rostova",
+      "title": "Managing Member",
+      "date_signed": "2026-11-15"
+    }
+  },
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# ACORD 810 (2015/12)\n## BUSINESS INCOME / EXTRA EXPENSE / RENTAL VALUE WORKSHEET\n\n**DATE (MM/DD/YYYY):** 11/15/2026 | **NAMED INSURED:** Oakridge Plaza Holdings, LLC\n**PREM #:** 001 | **BLDG #:** 001 | **ADDRESS:** 840 Boston Post Road, Milford, CT 06460\n**COVERAGE BASIS:** [ ] Business Income [ ] BI & Extra Expense [X] Rental Value Only\n\n### PART I: GROSS RENTAL INCOME (12-Month Projection)\n1. Annual Gross Rent (Occupied Space): $435,000\n2. Tenant Contributions (Taxes, CAM, Insurance): $105,000\n3. Fair Rental Value of Vacant Space: $0\n**TOTAL GROSS RENTAL INCOME (Sum of 1-3):** $540,000\n\n### PART II: DEDUCTIONS (Non-Continuing Expenses in Event of Total Loss)\n4. Janitorial Services: $12,500\n5. Landscaping / Snow Removal: $18,500\n6. Utilities (Water, Sewer, Trash, Common Electric): $25,000\n7. Ordinary Payroll / On-Site Maintenance: $0\n8. Property Management Fees (Variable portion): $4,000\n**TOTAL DEDUCTIONS (Sum of 4-8):** $60,000\n\n### PART III: NET EXPOSURE & LIMIT SELECTION\n**9. ESTIMATED NET RENTAL VALUE (Total Gross minus Total Deductions):** $480,000\n\n**10. SELECTED LIMIT OF INSURANCE:** $480,000\n**11. COINSURANCE %:** N/A | **MONTHLY LIMITATION:** 1/3\n\n### RENT ROLL SUMMARY\n| UNIT | TENANT NAME | SQ FT | ANNUAL BASE RENT |\n| :--- | :--- | :--- | :--- |\n| A | Gourmet Corner Market | 6,500 | $156,000 |\n| B | Harborview Dental & Orthodontics | 4,500 | $117,000 |\n| C | Coastal Physical Therapy & Wellness | 4,000 | $92,000 |\n| D | Edward Jones Financial Advisory | 3,500 | $70,000 |\n\n**PREPARED BY:** /s/ Elena Rostova | **TITLE:** Managing Member | **DATE:** 11/15/2026",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.942,
+        "minimum_page_confidence_score": 0.658,
+        "word_confidence_scores": [
+          { "text": "Rental", "confidence": 0.995 },
+          { "text": "Value", "confidence": 0.991 },
+          { "text": "$435,000", "confidence": 0.978 },
+          { "text": "$105,000", "confidence": 0.982 },
+          { "text": "$540,000", "confidence": 0.985 },
+          { "text": "$12,500", "confidence": 0.961 },
+          { "text": "$18,500", "confidence": 0.954 },
+          { "text": "$25,000", "confidence": 0.966 },
+          { "text": "$4,000", "confidence": 0.971 },
+          { "text": "$60,000", "confidence": 0.959 },
+          { "text": "$480,000", "confidence": 0.989 },
+          { "text": "1/3", "confidence": 0.742 },
+          { "text": "Gourmet", "confidence": 0.993 },
+          { "text": "Corner", "confidence": 0.994 },
+          { "text": "$156,000", "confidence": 0.968 },
+          { "text": "Elena", "confidence": 0.712 },
+          { "text": "Rostova", "confidence": 0.658 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "9. ESTIMATED NET RENTAL VALUE (Total Gross minus Total Deductions): $480,000\n10. SELECTED LIMIT OF INSURANCE: $480,000\n11. COINSURANCE %: N/A | MONTHLY LIMITATION: 1/3",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.941,
+            "minimum_content_confidence_score": 0.742,
+            "block_type_confidence_score": 0.994
+          }
+        },
+        {
+          "type": "table",
+          "content": "| UNIT | TENANT NAME | SQ FT | ANNUAL BASE RENT | ...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.976,
+            "minimum_content_confidence_score": 0.932,
+            "block_type_confidence_score": 0.998
+          }
+        }
+      ]
+    }
+  ]
+}

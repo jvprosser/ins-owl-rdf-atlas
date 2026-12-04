@@ -1,0 +1,506 @@
+{
+  "model": "mistral-ocr-2505",
+  "usage_info": {
+    "pages_processed": 9,
+    "doc_size_bytes": 3241920
+  },
+  "document_annotation": {
+    "submission_metadata": {
+      "application_date": "2026-11-15",
+      "forms_detected": [
+        "ACORD 125 (2016/03)",
+        "ACORD 140 (2016/03)",
+        "ACORD 126 (2016/03)"
+      ],
+      "status_of_transaction": "Quote"
+    },
+    "acord_125_applicant_information": {
+      "agency": {
+        "name": "Beacon Commercial Risk Partners, LLC",
+        "contact_name": "Marcus Vance, CIC",
+        "phone": "(212) 555-0194",
+        "email": "mvance@beaconrisk.example.com",
+        "agency_customer_id": "OAKR-00942"
+      },
+      "carrier": {
+        "name": "Travelers Indemnity Company",
+        "naic_code": "25658",
+        "program_name": "Commercial Package Policy"
+      },
+      "policy_information": {
+        "proposed_effective_date": "2026-12-01",
+        "proposed_expiration_date": "2027-12-01",
+        "billing_plan": "Direct",
+        "payment_plan": "Annual",
+        "total_estimated_premium": 18450.0
+      },
+      "first_named_insured": {
+        "name": "Oakridge Plaza Holdings, LLC",
+        "mailing_address": "1200 Harbor View Drive, Suite 400, Stamford, CT 06902",
+        "fein": "84-3920184",
+        "sic_code": "6512",
+        "naics_code": "531120",
+        "legal_entity": "LLC",
+        "date_business_started": "2018-04-15"
+      },
+      "prior_carrier_and_loss_summary": {
+        "current_carrier": "Hartford Fire Insurance Company",
+        "current_policy_number": "42-UEN-88412",
+        "five_year_total_incurred": 14250.0,
+        "claims_count": 1
+      }
+    },
+    "acord_140_property_section": {
+      "form_metadata": {
+        "form_number": "ACORD 140",
+        "form_edition": "2016/03",
+        "effective_date": "2026-12-01",
+        "named_insured": "Oakridge Plaza Holdings, LLC"
+      },
+      "premises_schedules": [
+        {
+          "premises_number": "001",
+          "building_number": "001",
+          "street_address": "840 Boston Post Road, Milford, CT 06460",
+          "building_description": "Oakridge Plaza Retail Strip Center",
+          "coverages": [
+            {
+              "subject_of_insurance": "Building",
+              "amount": 4250000,
+              "valuation": "RC",
+              "coinsurance_percent": 90,
+              "cause_of_loss": "Special",
+              "deductible": 5000
+            },
+            {
+              "subject_of_insurance": "Business Income & Extra Expense",
+              "amount": 480000,
+              "valuation": "ALS (12 Months)",
+              "monthly_limitation": "1/3",
+              "cause_of_loss": "Special",
+              "deductible": 72,
+              "deductible_type": "Hours Waiting Period"
+            },
+            {
+              "subject_of_insurance": "Ordinance or Law (Cov. B & C Combined)",
+              "amount": 500000,
+              "valuation": "RC",
+              "cause_of_loss": "Special",
+              "deductible": 5000
+            },
+            {
+              "subject_of_insurance": "Equipment Breakdown",
+              "amount": 4250000,
+              "valuation": "RC",
+              "cause_of_loss": "Comprehensive",
+              "deductible": 5000
+            },
+            {
+              "subject_of_insurance": "Outdoor Signs (Pylon & Facade)",
+              "amount": 35000,
+              "valuation": "RC",
+              "coinsurance_percent": 80,
+              "cause_of_loss": "Special",
+              "deductible": 1000
+            }
+          ],
+          "construction_and_cope": {
+            "construction_type": "Masonry Non-Combustible",
+            "iso_construction_code": "4",
+            "year_built": 2004,
+            "total_area_sq_ft": 18500,
+            "number_of_stories": 1,
+            "roof_type": "TPO Membrane",
+            "roof_year_replaced": 2021
+          },
+          "protection_and_security": {
+            "public_protection_class": "02",
+            "sprinklered": true,
+            "percent_sprinklered": 100,
+            "sprinkler_central_station_monitored": true
+          },
+          "additional_interests": [
+            {
+              "interest_type": "Mortgagee / Loss Payee",
+              "name": "First Coastal Commercial Bank",
+              "loan_number": "CRE-2018-44910"
+            }
+          ]
+        }
+      ]
+    },
+    "acord_126_commercial_general_liability": {
+      "form_metadata": {
+        "form_number": "ACORD 126",
+        "form_edition": "2016/03",
+        "form_title": "COMMERCIAL GENERAL LIABILITY SECTION",
+        "effective_date": "2026-12-01",
+        "named_insured": "Oakridge Plaza Holdings, LLC"
+      },
+      "coverages_and_limits": {
+        "coverage_form": "Commercial General Liability",
+        "trigger_type": "Occurrence",
+        "claims_made_retroactive_date": null,
+        "limits": {
+          "general_aggregate": 2000000,
+          "general_aggregate_applies_per": "Location",
+          "products_completed_operations_aggregate": 2000000,
+          "personal_and_advertising_injury": 1000000,
+          "each_occurrence": 1000000,
+          "damage_to_rented_premises_each_occurrence": 300000,
+          "medical_expense_any_one_person": 10000
+        },
+        "deductible": {
+          "bodily_injury_deductible": 0,
+          "property_damage_deductible": 0,
+          "deductible_basis": "Per Occurrence"
+        },
+        "other_coverages_or_endorsements": [
+          "CG 20 11 - Additional Insured - Managers or Lessors of Premises",
+          "CG 24 04 - Waiver of Transfer of Rights of Recovery Against Others",
+          "Hired & Non-Owned Auto Liability ($1,000,000 CSL)"
+        ]
+      },
+      "schedule_of_hazards": [
+        {
+          "location_number": "001",
+          "hazard_number": "001",
+          "classification_description": "Shopping Centers - Buildings or Premises - Not Occupied by the Insured (Lessor's Risk Only)",
+          "class_code": "67635",
+          "premium_basis": "Area",
+          "exposure": 18500,
+          "territory": "005",
+          "premises_ops_rate": 295.4,
+          "products_rate": 0.0,
+          "premises_ops_premium": 5465.0,
+          "products_premium": 0.0
+        },
+        {
+          "location_number": "001",
+          "hazard_number": "002",
+          "classification_description": "Parking - Public - Shopping Centers - Open Air (42 paved spaces)",
+          "class_code": "46604",
+          "premium_basis": "Area",
+          "exposure": 14200,
+          "territory": "005",
+          "premises_ops_rate": 55.28,
+          "products_rate": 0.0,
+          "premises_ops_premium": 785.0,
+          "products_premium": 0.0
+        }
+      ],
+      "claims_made_section": {
+        "applicable": false
+      },
+      "employee_benefits_liability": {
+        "applicable": false
+      },
+      "contractors_subcontractors_info": {
+        "draws_plans_designs_specifications": false,
+        "blasting_or_explosives": false,
+        "excavation_tunneling_underground": false,
+        "subcontractors_used": true,
+        "subcontractor_work_description": "Third-party snow/ice removal, landscaping, HVAC maintenance, and parking lot sweeping",
+        "percent_work_subcontracted": 100,
+        "certificates_of_insurance_collected": true,
+        "minimum_gl_limit_required_from_subs": 1000000
+      },
+      "products_completed_operations": {
+        "applicable": false,
+        "notes": "Real estate lessor's risk only; no manufacturing, distribution, or installation."
+      },
+      "additional_interests_gl": [
+        {
+          "interest_type": "Additional Insured - Managing Agent",
+          "name": "Harbor View Property Management, Inc.",
+          "address": "1200 Harbor View Drive, Suite 410, Stamford, CT 06902",
+          "location_number": "001",
+          "certificate_required": true
+        },
+        {
+          "interest_type": "Mortgagee / Additional Insured",
+          "name": "First Coastal Commercial Bank",
+          "address": "Attn: Commercial Loan Servicing, P.O. Box 90210, Hartford, CT 06103",
+          "loan_number": "CRE-2018-44910",
+          "location_number": "001",
+          "certificate_required": true
+        }
+      ],
+      "general_liability_underwriting_questions": [
+        {
+          "question_code": "1",
+          "question_text": "Any medical facilities provided or medical professionals employed or contracted?",
+          "answer": "N",
+          "explanation": "Tenants in Units B & C are independent medical/dental practices carrying their own liability policies."
+        },
+        {
+          "question_code": "2",
+          "question_text": "Any exposure to radioactive/nuclear materials?",
+          "answer": "N",
+          "explanation": "Dental X-ray equipment in Unit B is owned, operated, and insured solely by tenant Harborview Dental."
+        },
+        {
+          "question_code": "3",
+          "question_text": "Do/have past, present or discontinued operations involve(d) storing, treating, discharging, applying, disposing, or transporting of hazardous material?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "4",
+          "question_text": "Any operations sold, acquired, or discontinued in last five (5) years?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "5",
+          "question_text": "Do you rent or loan equipment to others?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "6",
+          "question_text": "Any watercraft, docks, floats owned, hired or leased?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "7",
+          "question_text": "Any parking facilities owned/rented?",
+          "answer": "Y",
+          "explanation": "Asphalt surface lot with 42 spaces; dedicated snow/ice removal contract with hold-harmless and AI status."
+        },
+        {
+          "question_code": "8",
+          "question_text": "Is a fee charged for parking?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "9",
+          "question_text": "Recreation facilities provided?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "10",
+          "question_text": "Are there any lodging operations including apartments?",
+          "answer": "N",
+          "explanation": "100% commercial retail/office occupancy; zero residential units."
+        },
+        {
+          "question_code": "11",
+          "question_text": "Is there a swimming pool on the premises?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "12",
+          "question_text": "Social events sponsored?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "13",
+          "question_text": "Are athletic teams sponsored?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "14",
+          "question_text": "Any structural alterations contemplated?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "15",
+          "question_text": "Any demolition exposure contemplated?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "16",
+          "question_text": "Has applicant been active in or is currently active in joint ventures?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "17",
+          "question_text": "Do you lease employees to or from other employers?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "18",
+          "question_text": "Is there a labor interchange with any other business or subsidiaries?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "19",
+          "question_text": "Are day care facilities operated or controlled?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "20",
+          "question_text": "Have any crimes occurred or been attempted on your premises within the last three (3) years?",
+          "answer": "N",
+          "explanation": null
+        },
+        {
+          "question_code": "21",
+          "question_text": "Is there a formal, written safety and security policy in effect?",
+          "answer": "Y",
+          "explanation": "Written slip-and-fall prevention log, winter weather salting protocol, and semi-annual tenant COI audit."
+        },
+        {
+          "question_code": "22",
+          "question_text": "Does the businesses' promotional literature make any representations about the safety or security of the premises?",
+          "answer": "N",
+          "explanation": null
+        }
+      ],
+      "signatures": {
+        "applicant_signature_detected": true,
+        "applicant_signed_by": "Elena Rostova",
+        "applicant_signature_date": "2026-11-15",
+        "producer_signature_detected": true,
+        "producer_signed_by": "Marcus Vance",
+        "producer_signature_date": "2026-11-15"
+      }
+    }
+  },
+  "pages": [
+    {
+      "index": 6,
+      "markdown": "# ACORD 126 (2016/03) - COMMERCIAL GENERAL LIABILITY SECTION\n**DATE:** 11/15/2026 | **NAMED INSURED:** Oakridge Plaza Holdings, LLC | **EFFECTIVE DATE:** 12/01/2026\n\n### COVERAGES & LIMITS\n- [X] COMMERCIAL GENERAL LIABILITY | [ ] CLAIMS MADE | [X] OCCURRENCE\n- **GENERAL AGGREGATE:** $2,000,000 | **LIMIT APPLIES PER:** [ ] POLICY [ ] PROJECT [X] LOC\n- **PRODUCTS - COMP/OP AGG:** $2,000,000 | **PERSONAL & ADV INJURY:** $1,000,000 | **EACH OCCURRENCE:** $1,000,000\n- **DAMAGE TO RENTED PREMISES (Ea occurrence):** $300,000 | **MED EXP (Any one person):** $10,000\n\n### SCHEDULE OF HAZARDS\n| LOC # | HAZ # | CLASSIFICATION DESCRIPTION | CLASS CODE | PREMIUM BASIS | EXPOSURE | TERR | PREM/OPS RATE | PREM/OPS PREMIUM |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 001 | 001 | Shopping Centers - Bldgs or Premises - Not Occupied by Insured (LRO) | 67635 | Area | 18,500 | 005 | 295.40 | $5,465 |\n| 001 | 002 | Parking - Public - Shopping Centers - Open Air | 46604 | Area | 14,200 | 005 | 55.28 | $785 |",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.952,
+        "minimum_page_confidence_score": 0.768,
+        "word_confidence_scores": [
+          { "text": "$2,000,000", "confidence": 0.989 },
+          { "text": "$1,000,000", "confidence": 0.991 },
+          { "text": "$300,000", "confidence": 0.984 },
+          { "text": "$10,000", "confidence": 0.987 },
+          { "text": "67635", "confidence": 0.962 },
+          { "text": "18,500", "confidence": 0.985 },
+          { "text": "295.40", "confidence": 0.814 },
+          { "text": "$5,465", "confidence": 0.973 },
+          { "text": "46604", "confidence": 0.958 },
+          { "text": "14,200", "confidence": 0.979 },
+          { "text": "55.28", "confidence": 0.768 },
+          { "text": "$785", "confidence": 0.969 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "GENERAL AGGREGATE: $2,000,000 | LIMIT APPLIES PER: [ ] POLICY [ ] PROJECT [X] LOC",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.976,
+            "minimum_content_confidence_score": 0.931,
+            "block_type_confidence_score": 0.991
+          }
+        },
+        {
+          "type": "table",
+          "content": "| LOC # | HAZ # | CLASSIFICATION DESCRIPTION | CLASS CODE | PREMIUM BASIS | EXPOSURE | TERR | PREM/OPS RATE | PREM/OPS PREMIUM | ...",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.934,
+            "minimum_content_confidence_score": 0.768,
+            "block_type_confidence_score": 0.988
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "markdown": "### CONTRACTORS / SUBCONTRACTORS\n- **SUBCONTRACTORS USED:** [X] YES (Snow/ice removal, landscaping, HVAC maintenance, sweeping) | **% SUBCONTRACTED:** 100%\n- **CERTIFICATES OF INSURANCE COLLECTED:** [X] YES | **MIN GL LIMIT:** $1,000,000\n\n### GENERAL INFORMATION (ACORD 126 QUESTIONS 1–12)\n- **1. Medical facilities/professionals?** [N] Tenants in Units B & C are independent practices.\n- **2. Radioactive/nuclear materials?** [N] Dental X-ray owned/insured solely by tenant.\n- **7. Any parking facilities owned/rented?** [Y] Asphalt lot (42 spaces); snow/ice contract w/ hold-harmless.\n- **8. Fee charged for parking?** [N]\n- **10. Lodging operations / apartments?** [N] 100% commercial retail/office.",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.967,
+        "minimum_page_confidence_score": 0.842,
+        "word_confidence_scores": [
+          { "text": "100%", "confidence": 0.993 },
+          { "text": "$1,000,000", "confidence": 0.988 },
+          { "text": "[N]", "confidence": 0.912 },
+          { "text": "[Y]", "confidence": 0.895 },
+          { "text": "42", "confidence": 0.974 },
+          { "text": "hold-harmless.", "confidence": 0.842 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "SUBCONTRACTORS USED: [X] YES | % SUBCONTRACTED: 100% | CERTIFICATES OF INSURANCE COLLECTED: [X] YES",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.971,
+            "minimum_content_confidence_score": 0.928,
+            "block_type_confidence_score": 0.986
+          }
+        },
+        {
+          "type": "text",
+          "content": "7. Any parking facilities owned/rented? [Y] Asphalt lot (42 spaces); snow/ice contract w/ hold-harmless.",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.948,
+            "minimum_content_confidence_score": 0.842,
+            "block_type_confidence_score": 0.982
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "markdown": "### GENERAL INFORMATION (ACORD 126 QUESTIONS 13–22)\n- **20. Crimes occurred/attempted in last 3 years?** [N]\n- **21. Formal, written safety and security policy?** [Y] Written slip-and-fall log, salting protocol, semi-annual COI audit.\n- **22. Promotional literature safety representations?** [N]\n\n### ADDITIONAL INTERESTS (GL)\n- **INTEREST:** [X] ADDITIONAL INSURED (Managing Agent) | **NAME:** Harbor View Property Management, Inc.\n- **INTEREST:** [X] MORTGAGEE / ADDITIONAL INSURED | **NAME:** First Coastal Commercial Bank | **LOAN #:** CRE-2018-44910\n\n### SIGNATURES\n- **APPLICANT'S SIGNATURE:** /s/ Elena Rostova | **DATE:** 11/15/2026\n- **PRODUCER'S SIGNATURE:** /s/ Marcus Vance | **DATE:** 11/15/2026",
+      "dimensions": {
+        "dpi": 300,
+        "height": 3300,
+        "width": 2550
+      },
+      "confidence_scores": {
+        "average_page_confidence_score": 0.939,
+        "minimum_page_confidence_score": 0.691,
+        "word_confidence_scores": [
+          { "text": "COI", "confidence": 0.941 },
+          { "text": "Harbor", "confidence": 0.988 },
+          { "text": "View", "confidence": 0.985 },
+          { "text": "CRE-2018-44910", "confidence": 0.904 },
+          { "text": "Elena", "confidence": 0.738 },
+          { "text": "Rostova", "confidence": 0.691 },
+          { "text": "Marcus", "confidence": 0.812 },
+          { "text": "Vance", "confidence": 0.795 }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "content": "21. Formal, written safety and security policy? [Y] Written slip-and-fall log, salting protocol, semi-annual COI audit.",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.959,
+            "minimum_content_confidence_score": 0.915,
+            "block_type_confidence_score": 0.984
+          }
+        },
+        {
+          "type": "text",
+          "content": "APPLICANT'S SIGNATURE: /s/ Elena Rostova | DATE: 11/15/2026",
+          "confidence_scores": {
+            "average_content_confidence_score": 0.809,
+            "minimum_content_confidence_score": 0.691,
+            "block_type_confidence_score": 0.961
+          }
+        }
+      ]
+    }
+  ]
+}
