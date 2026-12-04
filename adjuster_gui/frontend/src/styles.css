@@ -252,8 +252,15 @@ html, body, #root {
   font-size: 0.85rem;
 }
 
-.composer .btn {
-  align-self: flex-end;
+.composer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .bubble {

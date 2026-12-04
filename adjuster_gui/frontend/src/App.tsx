@@ -101,6 +101,7 @@ export default function App() {
   const anchorUserId = useRef<string | null>(null);
   const placedScroll = useRef<number | null>(null);
   const configRef = useRef<AgentConfig>(loadConfig());
+  const abortRef = useRef<AbortController | null>(null);
 
   const showStatus = useCallback((text: string, isError = false) => {
     statusErrorRef.current = isError;
@@ -290,6 +291,8 @@ export default function App() {
       anchorUserId.current = userId;
       placedScroll.current = null;
       setActiveClaim(claimId);
+      const controller = new AbortController();
+      abortRef.current = controller;
       setBusy(true);
       setError(null);
       setStep(null);
@@ -299,7 +302,7 @@ export default function App() {
         { id: `pending-${turnId}`, role: "agent", text: "Waiting for the agent…", turnId },
       ]);
       try {
-        const started = await kickoffMessage(config, userText);
+        const started = await kickoffMessage(config, userText, controller.signal);
         const traceId = started.trace_id || started.conversation_id;
         let answer = "The agent finished without a reply.";
         let nextStep: string | null = null;
@@ -317,7 +320,7 @@ export default function App() {
           nextStep = update.next_step;
           showTurn(turnId, [answer]);
           rendered = true;
-        });
+        }, controller.signal);
         if (!rendered) {
           if (completed) showTurn(turnId, [answer]);
           else {
@@ -328,10 +331,15 @@ export default function App() {
         setStep(nextStep);
         if (statusErrorRef.current) showStatus("");
       } catch (e) {
+        setMessages((prev) => prev.filter((message) => message.id !== `pending-${turnId}`));
+        if (controller.signal.aborted) {
+          showStatus("Stopped.");
+          return;
+        }
         const text = e instanceof Error ? e.message : String(e);
         showStatus(text, true);
-        setMessages((prev) => prev.filter((message) => message.id !== `pending-${turnId}`));
       } finally {
+        if (abortRef.current === controller) abortRef.current = null;
         setBusy(false);
       }
     },
@@ -344,6 +352,10 @@ export default function App() {
     },
     [sendText]
   );
+
+  const stopTrace = () => {
+    abortRef.current?.abort();
+  };
 
   const sendComposer = () => {
     const userText = composer.trim();
@@ -478,9 +490,14 @@ export default function App() {
                 sendComposer();
               }}
             />
-            <button className="btn btn--accent" type="submit" disabled={busy || !composer.trim()}>
-              Send
-            </button>
+            <div className="composer-actions">
+              <button className="btn" type="button" onClick={stopTrace} disabled={!busy}>
+                Stop
+              </button>
+              <button className="btn btn--accent" type="submit" disabled={busy || !composer.trim()}>
+                Send
+              </button>
+            </div>
           </form>
         </aside>
       </div>

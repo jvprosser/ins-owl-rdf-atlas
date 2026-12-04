@@ -115,10 +115,15 @@ export async function saveBpmnLayout(positions: Record<string, NodePosition>): P
   if (!res.ok) throw new Error(await errorText(res, "Failed to save BPMN"));
 }
 
-export async function kickoffMessage(config: AgentConfig, userInput: string): Promise<KickoffResult> {
+export async function kickoffMessage(
+  config: AgentConfig,
+  userInput: string,
+  signal?: AbortSignal
+): Promise<KickoffResult> {
   const res = await fetch(appUrl("/api/agent/kickoff"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
+    signal,
     body: JSON.stringify({
       base_url: config.baseUrl,
       token: config.token,
@@ -133,7 +138,8 @@ export async function kickoffMessage(config: AgentConfig, userInput: string): Pr
 export async function streamEvents(
   config: AgentConfig,
   traceId: string,
-  onUpdate: (update: EventsResult) => void
+  onUpdate: (update: EventsResult) => void,
+  signal?: AbortSignal
 ): Promise<void> {
   const params = new URLSearchParams({
     base_url: config.baseUrl,
@@ -141,6 +147,7 @@ export async function streamEvents(
   });
   const res = await fetch(appUrl(`/api/agent/events/stream?${params}`), {
     headers: { "X-Workflow-Token": config.token },
+    signal,
   });
   if (!res.ok) throw new Error(await errorText(res, "Event stream failed"));
   if (!res.body) throw new Error("Event stream failed");

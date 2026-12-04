@@ -7,13 +7,15 @@ than starting uvicorn in that kernel (asyncio/event-loop conflicts), we spawn uv
 as a **child process** with ``subprocess.Popen`` — the same pattern as the Process
 Mapper (AgentBPM).
 
-Re-running the entrypoint cell must not start a second server on the same port. If our
-server is already healthy, we attach to the existing subprocess (no-op restart).
+Re-running the entrypoint replaces the uvicorn child. A previous Application
+engine can exit and leave that child listening, still serving the old code.
 """
 
 from __future__ import annotations
 
 import os
+import re
+import signal
 import socket
 import subprocess
 import sys
@@ -80,13 +82,42 @@ def _wait_port_free(host: str, port: int, timeout: float) -> bool:
     return False
 
 
-def _proc_alive() -> bool:
-    proc = app_main._server_proc
-    return proc is not None and proc.poll() is None
+def _command(pid: int) -> str:
+    try:
+        return subprocess.check_output(
+            ["ps", "-p", str(pid), "-o", "command="],
+            text=True,
+            stderr=subprocess.DEVNULL,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return ""
 
 
-def _already_running() -> bool:
-    return _proc_alive() and _health_ok(app_main.APP_HOST, app_main.APP_PORT)
+def _listener_pids(port: int) -> list[int]:
+    attempts = (
+        ["lsof", "-nP", "-t", f"-iTCP:{port}", "-sTCP:LISTEN"],
+        ["fuser", "-n", "tcp", str(port)],
+    )
+    pids: list[int] = []
+    for cmd in attempts:
+        try:
+            out = subprocess.check_output(cmd, text=True, stderr=subprocess.STDOUT)
+        except (OSError, subprocess.CalledProcessError):
+            continue
+        for token in out.replace("\n", " ").split():
+            if token.isdigit():
+                pids.append(int(token))
+        if pids:
+            return pids
+    try:
+        out = subprocess.check_output(
+            ["ss", "-ltnp", f"sport = :{port}"],
+            text=True,
+            stderr=subprocess.DEVNULL,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    return [int(pid) for pid in re.findall(r"pid=(\d+)", out)]
 
 
 def _stop_existing() -> None:
@@ -100,10 +131,38 @@ def _stop_existing() -> None:
             proc.kill()
             proc.wait(timeout=5)
     app_main._server_proc = None
-    if not _wait_port_free(app_main.APP_HOST, app_main.APP_PORT, _PORT_FREE_TIMEOUT_S):
+
+
+def _stop_orphan_server() -> None:
+    """Stop a leftover uvicorn from an earlier Application engine."""
+    host = app_main.APP_HOST
+    port = app_main.APP_PORT
+    if not _port_in_use(host, port):
+        return
+    if not _health_ok(host, port):
         raise RuntimeError(
-            f"Port {app_main.APP_PORT} is still in use after shutdown. "
-            "Restart the CML kernel, or stop the other Application using this port."
+            f"Port {port} is in use but is not our /health endpoint. "
+            "Restart the CML kernel or free the port before starting."
+        )
+    pids = [pid for pid in _listener_pids(port) if "app.main:app" in _command(pid)]
+    if not pids:
+        raise RuntimeError(
+            f"Port {port} is serving Claims Copilot, but this process cannot replace it. "
+            "Stop the Application in Cloudera AI, then start it again."
+        )
+    for pid in pids:
+        os.kill(pid, signal.SIGTERM)
+    if _wait_port_free(host, port, _PORT_FREE_TIMEOUT_S):
+        return
+    for pid in pids:
+        try:
+            os.kill(pid, signal.SIGKILL)
+        except OSError:
+            pass
+    if not _wait_port_free(host, port, 5):
+        raise RuntimeError(
+            f"Port {port} is still in use after shutdown. "
+            "Stop the Application in Cloudera AI, then start it again."
         )
 
 
@@ -124,31 +183,21 @@ def _uvicorn_cmd() -> list[str]:
 
 def run() -> None:
     """Spawn uvicorn in a subprocess and block until it exits."""
-    if _already_running():
-        print(
-            f"Claims Copilot already serving on port {app_main.APP_PORT} "
-            "(re-run attaches to the running server; no restart)."
-        )
-        try:
-            app_main._server_proc.wait()
-        except KeyboardInterrupt:
-            _stop_existing()
-        return
+
+    def _stop_on_signal(signum: int, _frame: object) -> None:
+        _stop_existing()
+        raise SystemExit(128 + signum)
+
+    signal.signal(signal.SIGTERM, _stop_on_signal)
+    signal.signal(signal.SIGINT, _stop_on_signal)
 
     # A re-run in the same kernel keeps the already-imported APP_HOST. On CML
     # that must be loopback even if an older import captured 0.0.0.0.
     if os.environ.get("CDSW_APP_PORT") and not os.environ.get("APP_HOST"):
         app_main.APP_HOST = "127.0.0.1"
 
-    if _port_in_use(app_main.APP_HOST, app_main.APP_PORT) and not _health_ok(
-        app_main.APP_HOST, app_main.APP_PORT
-    ):
-        raise RuntimeError(
-            f"Port {app_main.APP_PORT} is in use but is not our /health endpoint. "
-            "Restart the CML kernel or free the port before starting."
-        )
-
     _stop_existing()
+    _stop_orphan_server()
 
     proc = subprocess.Popen(
         _uvicorn_cmd(),
